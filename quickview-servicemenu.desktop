@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Service
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+MimeType=all/all;
+Actions=quickview;
+X-KDE-Priority=TopLevel
+
+[Desktop Action quickview]
+Name=Quick View
+Name[de]=Schnellansicht
+Name[fr]=Aperçu rapide
+Name[es]=Vista rápida
+Name[pt]=Visualização rápida
+Name[zh]=快速查看
+Icon=view-preview
+Exec=quickview %F
