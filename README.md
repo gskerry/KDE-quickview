@@ -148,4 +148,4 @@ Then install: `pip3 install --user PySide6`
 
 ## License
 
-MIT — do whatever you like with it.
+MIT License.
