@@ -115,12 +115,14 @@ Exec=quickview %F
 SM5="$HOME/.local/share/kservices5/ServiceMenus"
 mkdir -p "$SM5"
 echo "$SERVICE_CONTENT" > "$SM5/quickview.desktop"
+chmod +x "$SM5/quickview.desktop"   # KDE refuses to run non-executable .desktop files
 info "Service menu → $SM5/quickview.desktop"
 
 # KDE 6
 SM6="$HOME/.local/share/kio/servicemenus"
 mkdir -p "$SM6"
 echo "$SERVICE_CONTENT" > "$SM6/quickview.desktop"
+chmod +x "$SM6/quickview.desktop"   # same requirement for Plasma 6
 info "Service menu → $SM6/quickview.desktop"
 
 # ── Rebuild KDE caches ────────────────────────────────────────────────────────
